@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "486264897285",
+    "project_id": "bharatkaamsetu",
+    "storage_bucket": "bharatkaamsetu.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:486264897285:android:f731eb6e71fd5ba040016c",
+        "android_client_info": {
+          "package_name": "com.womenssaloon99.womenssaloon99"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCas2e8n_zIXpCYMLkFqOMDZtD0Fhjwy-U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
